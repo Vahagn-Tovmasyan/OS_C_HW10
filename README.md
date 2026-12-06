@@ -12,7 +12,7 @@
 
 **Screenshot:**
 
-
+<img width="460" height="171" alt="image" src="https://github.com/user-attachments/assets/3e5a4c65-a011-4d82-880b-2d6b0bda506f" />
 
 ## Problem 2 – Bank Account
 
@@ -27,6 +27,7 @@
 
 **Screenshot:**
 
+<img width="460" height="394" alt="image" src="https://github.com/user-attachments/assets/75c3d963-6c59-483f-bda6-9547a6eda6d7" />
 
 ## Problem 3 – Bounded Buffer
 
@@ -36,6 +37,7 @@ The program produced 10 items and consumed all 10 items.
 
 **Screenshot:**
 
+<img width="329" height="311" alt="image" src="https://github.com/user-attachments/assets/74fba407-a28c-4e44-8e9d-cfa6e2c28350" />
 
 ## Problem 4 – Ordered Printing
 
@@ -45,6 +47,7 @@ The observed output follows the required order: `A 0`, `B 0`, `C 0`, `A 1`, `B 1
 
 **Screenshot:**
 
+<img width="329" height="226" alt="image" src="https://github.com/user-attachments/assets/37893457-170a-442f-ba6d-a811571fd8eb" />
 
 ## Problem 5 – Printer Pool
 
@@ -54,3 +57,4 @@ The expected maximum number of simultaneous print jobs is 3.
 
 **Screenshot:**
 
+<img width="348" height="282" alt="image" src="https://github.com/user-attachments/assets/f7b20bee-1ca4-4d39-ba6f-0b4fc67965f3" />
